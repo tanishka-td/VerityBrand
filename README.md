@@ -7,7 +7,7 @@ VerityBrand is a brand-governance prototype for checking campaign copy against a
 VerityBrand was built by two people for the CodeTitans hackathon.
 
 - **Tanishka Dass**, team lead and AI/ML lead: the deterministic claim checker, meaning the claim cue extraction, the source overlap scoring and its thresholds, the supported / contradicted / outdated / unverified decision, and the reviewer questions. She also built the review and approval screen, the guided Daybreak sample, the image preview and OCR path, and the standalone Python analyzer in `analysis/`.
-- **Sanskriti Kotnala**, the Supabase layer: the schema and migrations, the row-level security and approval-integrity policies, the `submit-review` Edge Function and its shared submission module, and the database tests. She adapted the checker to run inside the Edge Function as `supabase/functions/_shared/reviewAnalyzer.ts`, and added the rule that keeps expired, future-dated or malformed sources out of matching.
+- **Sanskriti Kotnala**, the Supabase layer: the schema and migrations, the row-level security and approval-integrity policies, the `submit-review` Edge Function and its shared submission module, and the database tests. She adapted the checker to run inside the Edge Function as `supabase/functions/_shared/reviewAnalyzer.ts`, and added the rule that keeps future-dated, reversed-range and malformed-date sources out of matching, with expired sources left eligible on purpose so an expired approval produces an outdated finding rather than a vague unverified one.
 
 Both worked across `frontend/src`; the commit history is the record of who changed what.
 

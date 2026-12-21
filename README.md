@@ -2,6 +2,8 @@
 
 VerityBrand is a brand-governance prototype for checking campaign copy against approved brand sources. It explains the evidence behind a finding and keeps review and final approval with people.
 
+**Live demo:** [tanishka-td.github.io/VerityBrand](https://tanishka-td.github.io/VerityBrand/)
+
 ## Who built what
 
 VerityBrand was built by two people for the CodeTitans hackathon.
